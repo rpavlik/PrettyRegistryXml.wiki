@@ -1,1 +1,1 @@
-- [PrettyRegistryXml.Core][]
+- [PrettyRegistryXml.Core](PrettyRegistryXml.Core)
