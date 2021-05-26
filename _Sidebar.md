@@ -1,4 +1,4 @@
 Reference docs:
 
-- [PrettyRegistryXml.Core assembly - core library](docs/PrettyRegistryXml.Core)
-- [PrettyRegistryXml.OpenXR assembly - OpenXR customization and policy](docs/PrettyRegistryXml.OpenXR) - as an example of integration
+- [PrettyRegistryXml.Core assembly - core library](PrettyRegistryXml.Core)
+- [PrettyRegistryXml.OpenXR assembly - OpenXR customization and policy](PrettyRegistryXml.OpenXR) - as an example of integration
