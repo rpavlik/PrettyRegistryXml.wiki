@@ -1,0 +1,1 @@
+- [PrettyRegistryXml.Core][]
